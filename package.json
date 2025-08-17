@@ -1,0 +1,33 @@
+{
+  "name": "visual-memory-search",
+  "version": "1.0.0",
+  "description": "Search your screenshot history using natural language queries for both text content and visual elements",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "keywords": ["visual", "memory", "search", "ocr", "screenshots", "ai"],
+  "author": "Raghuram",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.3",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "fuse.js": "^7.0.0",
+    "helmet": "^7.1.0",
+    "mongoose": "^8.0.3",
+    "multer": "^1.4.5-lts.1",
+    "natural": "^6.12.0",
+    "sharp": "^0.33.1",
+    "tesseract.js": "^5.0.4"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
